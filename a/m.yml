@@ -1,0 +1,3 @@
+versionControl:
+  git:
+    pathToGit: C:\Users\Public\gha-poc\g.exe
